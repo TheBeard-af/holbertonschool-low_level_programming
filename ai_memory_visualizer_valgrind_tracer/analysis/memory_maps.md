@@ -30,4 +30,4 @@ When a recursive call returns, its local variables reach the end of their lifeti
 
 ## AI Review
 
-An initial assumption was that a new recursive call replaces the previous `marker` variable. This is incorrect. Each recursive call has its own stack frame and separate local variables.
+The initial analysis was more thna 3 pages long. There was a lot of repetition and it was very difficult to understand. I asked it to condense it and then varified it.
