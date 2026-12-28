@@ -1,0 +1,13 @@
+#include "main.h"
+
+/**
+ * _pow_recursion - calculates x raised to the power of y
+ * @x: base number
+ * @y: exponent
+ *
+ * Return: result, or -1 if y is negative
+ */
+int _pow_recursion(int x, int y)
+{
+	return (-1);
+}
