@@ -8,4 +8,14 @@
  */
 void _puts_recursion(char *s)
 {
+	char *h = s;
+
+	if (*h == '\0')
+	{
+		_putchar('\n');
+		return;
+	}
+	_putchar(*h);
+	h++;
+	_puts_recursion(h);
 }
