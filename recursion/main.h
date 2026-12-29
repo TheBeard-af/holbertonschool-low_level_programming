@@ -10,5 +10,5 @@ int _sqrt_recursion(int n);
 int is_prime_number(int n);
 int _putchar(char c);
 int find_prime(int n, int guess);
-x
+
 #endif
